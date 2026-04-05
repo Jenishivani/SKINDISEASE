@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Dataset and outputs
+HAM10000_images_part_1/
+HAM10000_images_part_2/
+HAM10000_metadata.csv
+skin_disease_model.h5
+training_history.csv
+confusion_matrix.png
+
+# Jupyter
+.ipynb_checkpoints/
